@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 262" width="840" height="262" role="img" aria-label="Lakshya Vasudeva. Started coding at 7 and teaching at 8. Interned at Zebra Technologies, worked with Interac, researched at Harvard. Now building Origin, a wearable to talk to your AI agents telepathically.">
+  <style>
+    .name { font: 600 54px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; letter-spacing: -1.6px; fill: #1f2328; }
+    .bio { font: 400 17px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #59636e; }
+    .bio tspan { fill: #1f2328; }
+    .cap { font: 400 11px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; letter-spacing: 0.3px; fill: #59636e; }
+    .trace { fill: none; stroke: #cf4a1c; stroke-width: 1.5; stroke-linejoin: round; stroke-linecap: round;
+             stroke-dasharray: 6000; animation: draw 3.2s cubic-bezier(.3,.1,.2,1) .2s backwards; }
+    .rise { animation: rise .9s ease-out backwards; }
+    .dot { fill: #cf4a1c; animation: show .3s linear 3.3s backwards, pulse 1.8s ease-in-out 3.6s infinite; }
+    /* Everything rests in its final state, so a renderer that does not
+       animate still shows the finished picture. */
+    @keyframes draw { from { stroke-dashoffset: 6000; } to { stroke-dashoffset: 0; } }
+    @keyframes rise { from { opacity: 0; transform: translateY(8px); } }
+    @keyframes show { from { opacity: 0; } }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .25; } }
+    @media (prefers-reduced-motion: reduce) {
+      .trace, .rise, .dot { animation: none; }
+    }
+  </style>
+  <text class="name rise" x="0" y="58">Lakshya Vasudeva</text>
+  <text class="bio rise" x="2" y="100" style="animation-delay:.2s">Started coding at 7 and teaching at 8.</text>
+  <text class="bio rise" x="2" y="127" style="animation-delay:.35s">Interned at <tspan>Zebra Technologies</tspan>, worked with <tspan>Interac</tspan>, researched at <tspan>Harvard</tspan>.</text>
+  <text class="bio rise" x="2" y="154" style="animation-delay:.5s">Now building <tspan>Origin</tspan> -- a wearable to talk to your AI agents telepathically.</text>
+  <path class="trace" d="M0.0 200.4 L4.6 195.5 L9.1 197.8 L13.7 197.8 L18.3 203.1 L22.8 201.3 L27.4 232.0 L31.9 204.1 L36.5 182.0 L41.1 204.1 L45.6 197.8 L50.2 202.2 L54.8 204.1 L59.3 204.1 L63.9 201.3 L68.5 197.8 L73.0 199.5 L77.6 194.7 L82.1 197.8 L86.7 198.7 L91.3 202.2 L95.8 199.5 L100.4 198.7 L105.0 200.4 L109.5 201.3 L114.1 199.5 L118.7 206.2 L123.2 194.7 L127.8 195.5 L132.3 199.5 L136.9 197.8 L141.5 204.1 L146.0 197.8 L150.6 196.3 L155.2 199.5 L159.7 199.5 L164.3 197.8 L168.9 213.7 L173.4 182.0 L178.0 203.1 L182.5 232.0 L187.1 196.3 L191.7 197.8 L196.2 187.9 L200.8 184.9 L205.4 198.7 L209.9 197.0 L214.5 197.0 L219.0 186.1 L223.6 196.3 L228.2 195.5 L232.7 183.1 L237.3 193.3 L241.9 182.0 L246.4 199.5 L251.0 200.4 L255.6 191.2 L260.1 198.7 L264.7 232.0 L269.2 192.6 L273.8 198.7 L278.4 232.0 L282.9 197.8 L287.5 198.7 L292.1 199.5 L296.6 198.7 L301.2 213.7 L305.8 196.3 L310.3 199.5 L314.9 182.0 L319.4 197.8 L324.0 196.3 L328.6 198.7 L333.1 182.6 L337.7 197.8 L342.3 232.0 L346.8 182.0 L351.4 200.4 L356.0 201.3 L360.5 202.2 L365.1 195.5 L369.6 192.6 L374.2 203.1 L378.8 197.8 L383.3 182.0 L387.9 204.1 L392.5 195.5 L397.0 200.4 L401.6 199.5 L406.2 199.5 L410.7 204.1 L415.3 196.3 L419.8 204.1 L424.4 199.5 L429.0 200.4 L433.5 203.1 L438.1 201.3 L442.7 194.0 L447.2 198.7 L451.8 199.5 L456.4 208.4 L460.9 204.1 L465.5 202.2 L470.0 196.3 L474.6 203.1 L479.2 203.1 L483.7 201.3 L488.3 201.3 L492.9 198.7 L497.4 202.2 L502.0 201.3 L506.6 232.0 L511.1 200.4 L515.7 200.4 L520.2 200.4 L524.8 232.0 L529.4 199.5 L533.9 204.1 L538.5 202.2 L543.1 182.0 L547.6 196.3 L552.2 199.5 L556.8 232.0 L561.3 232.0 L565.9 232.0 L570.4 232.0 L575.0 232.0 L579.6 232.0 L584.1 232.0 L588.7 224.5 L593.3 232.0 L597.8 232.0 L602.4 232.0 L607.0 182.0 L611.5 232.0 L616.1 182.0 L620.6 232.0 L625.2 182.0 L629.8 182.0 L634.3 232.0 L638.9 232.0 L643.5 232.0 L648.0 232.0 L652.6 232.0 L657.1 232.0 L661.7 204.1 L666.3 206.2 L670.8 202.2 L675.4 210.9 L680.0 206.2 L684.5 202.2 L689.1 182.0 L693.7 182.0 L698.2 232.0 L702.8 232.0 L707.3 198.7 L711.9 182.0 L716.5 232.0 L721.0 232.0 L725.6 232.0 L730.2 232.0 L734.7 232.0 L739.3 232.0 L743.9 232.0 L748.4 232.0 L753.0 232.0 L757.5 232.0 L762.1 232.0 L766.7 232.0 L771.2 232.0 L775.8 232.0 L780.4 232.0 L784.9 232.0 L789.5 232.0 L794.1 232.0 L798.6 232.0 L803.2 232.0 L807.7 232.0 L812.3 232.0 L816.9 232.0 L821.4 232.0 L826.0 232.0"/>
+  <circle class="dot" cx="832.0" cy="232.0" r="3.2"/>
+  <text class="cap rise" x="2" y="256" style="animation-delay:.6s">my commits per day, last 6 months</text>
+</svg>
